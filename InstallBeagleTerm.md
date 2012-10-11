@@ -2,7 +2,7 @@
 
 # Introduction
 
-Beagle Term runs on Google Chrome Canary Ver.24 and newer versions.
+Beagle Term runs on Google Chrome Canary Ver.24 and newer versions Or Chrome Dev.
 
 Because of issue of Chrome.Serial API, Currently Beagle Term works only in MacOS and Linux(Ubuntu ,.).
 
