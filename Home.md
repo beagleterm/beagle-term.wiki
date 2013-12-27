@@ -1,3 +1,6 @@
+<script type="text/javascript" src="https://apis.google.com/js/plusone.js"></script>
+<g:plusone></g:plusone>
+
 #Home
 
 ##Welcome to the Beagle Term wiki!
