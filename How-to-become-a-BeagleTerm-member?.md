@@ -8,3 +8,5 @@ Plus, you should demonstrate your ability ...
 - ability to write good code (last but certainly not least)
 
 Then ask someone to nominate you.
+
+![](https://raw.githubusercontent.com/beagleterm/beagle-term/master/aa.jpg)
